@@ -245,10 +245,6 @@ const EmojiGame = () => {
     return Math.min(Math.floor((score / initialEmojis.length) * maxBalloons), maxBalloons);
   };
 
-  const getBalloonEmoji = () => {
-    return initialEmojis[Math.floor(Math.random() * initialEmojis.length)];
-  };
-
   return (
     <div className="game-container">
       {gameWon && <Confetti width={windowSize.width} height={windowSize.height} />}
